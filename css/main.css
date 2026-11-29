@@ -659,7 +659,6 @@ h4.colpadding {
     --scroll-instagram-base: #1a1528;
     --scroll-movember: #000000;
     --scroll-rolld: #C62828;
-    --scroll-samwood: #FE8835;
     --scroll-vintage: #000000;
     --scroll-black: #000000;
     --scroll-instagram-icon: #c4b5fd;
@@ -785,11 +784,6 @@ h4.colpadding {
 .scroll-bg-layer--rolld {
     z-index: 3;
     background-color: var(--scroll-rolld);
-}
-
-.scroll-bg-layer--samwood {
-    z-index: 4;
-    background-color: var(--scroll-samwood);
 }
 
 .scroll-bg-layer--vintage {
@@ -925,10 +919,6 @@ header.wrapper,
 
 .work-item[data-color="rolld"] {
     --work-item-aap-icon-bg: var(--scroll-rolld);
-}
-
-.work-item[data-color="samwood"] {
-    --work-item-aap-icon-bg: var(--scroll-samwood);
 }
 
 .work-item[data-color="vintage"] {

@@ -43,9 +43,7 @@ Replace the matching placeholder in the `CASE_STUDY_URLS` object:
 var CASE_STUDY_URLS = {
   'btn-instagram': 'PASTE_NEW_CIPHERTEXT_HERE',  // ← replace this line
   'btn-movember':  'BASE64_CIPHERTEXT_HERE',
-  'btn-rolld':     'BASE64_CIPHERTEXT_HERE',
-  'btn-samwood':   'BASE64_CIPHERTEXT_HERE',
-  'btn-vintage':   'BASE64_CIPHERTEXT_HERE'
+  'btn-rolld':     'BASE64_CIPHERTEXT_HERE'
 };
 ```
 
