@@ -110,8 +110,14 @@
     fig.innerHTML =
       `<div class="tile-media"><img loading="lazy" decoding="async"></div>` +
       `<figcaption class="tile-desc"><div class="tile-headline"></div></figcaption>`;
+    const media = fig.querySelector(".tile-media");
     const img = fig.querySelector("img");
+    // Fade the capture in once it has loaded (or failed, so the skeleton never sticks).
+    const reveal = () => media.classList.add("is-loaded");
+    img.addEventListener("load", reveal);
+    img.addEventListener("error", reveal);
     img.src = item.src;
+    if (img.complete && img.naturalWidth) reveal(); // already cached
     img.alt = label(item);
     fig.querySelector(".tile-headline").textContent = `Step ${item.step}`;
     return fig;

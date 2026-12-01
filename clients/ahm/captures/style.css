@@ -145,6 +145,28 @@ main {
   height: 100%;
   object-fit: cover;
   object-position: top;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+/* Skeleton: a soft light sweep until the capture has loaded, then it fades out. */
+.tile-media { position: relative; }
+.tile-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.75) 50%, transparent 70%) var(--bg);
+  background-size: 250% 100%;
+  animation: skeleton 1.6s ease-in-out infinite;
+  transition: opacity 0.4s ease;
+}
+.tile-media.is-loaded::before { opacity: 0; }
+.tile-media.is-loaded img { opacity: 1; }
+@keyframes skeleton {
+  from { background-position: 150% 0; }
+  to { background-position: -50% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tile-media::before { animation: none; }
 }
 .tile-desc {
   padding: 10px 16px 12px;
